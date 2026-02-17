@@ -1,0 +1,64 @@
+<!DOCTYPE HTML>
+<html>
+<head>
+<title>Feedback Form</title>
+<style>
+body{
+font-family:Aireal;
+background-color:white;
+}
+form{
+width:400px;
+margin:50px auto;
+padding:20px;
+background-color:white;
+border-radius:8px;
+}
+h2
+{
+text-align:center;
+}
+input,textarea,select{
+width:100%;
+padding:8px;
+margin:50px auto;
+}
+
+button{
+width:auto;
+padding:auto;
+}
+</style>
+</head>
+<body>
+<h2>Feedback Form</h2>
+ <form >
+        Name: <br>
+        <input type="text" name="name"><br><br>
+
+        Email: <br>
+        <input type="email" name="email"><br><br>
+
+        Gender: <br>
+        <input type="radio" name="gender"> Male
+        <input type="radio" name="gender"> Female<br><br>
+
+        Rating: <br>
+        <select>
+            <option>Excellent</option>
+            <option>Good</option>
+            <option>Average</option>
+            <option>Poor</option>
+        </select><br><br>
+
+        Feedback: <br>
+        <textarea rows="4" cols="30"></textarea><br><br>
+
+        <input type="submit" value="Submit">
+        <input type="reset" value="Reset">
+
+    </form>
+
+</body>
+</html>
+
